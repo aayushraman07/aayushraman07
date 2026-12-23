@@ -1,0 +1,26 @@
+<div align="center">
+
+# Hi, I’m Ayush 👋
+
+**CSE (Data Science) student · Applied machine learning · Environmental data**
+
+I build practical projects around computer vision, geospatial monitoring, and decision support.
+
+<a href="https://aayushraman07.github.io/fieldwise-weather-planner/"><strong>🌿 Try Fieldwise — a live seven-day field weather planner</strong></a>
+
+</div>
+
+## Featured work
+
+| Project | What it explores |
+| --- | --- |
+| [Fieldwise](https://github.com/aayushraman07/fieldwise-weather-planner) · [Live demo](https://aayushraman07.github.io/fieldwise-weather-planner/) | A small, key-free weather planning dashboard with rain, heat, and reference ET₀ signals. |
+| [Blue Sentinel](https://github.com/aayushraman07/blue-sentinel-mangrove-mrv) | A multi-sensor mangrove monitoring research prototype, with its archived experiment and limitations documented. |
+| [Plant Disease Classifier](https://github.com/aayushraman07/Plant-Disease-Classifier) | Transfer learning for plant-leaf disease classification with MobileNetV2 and PlantVillage. |
+| [Mangrove Segmentation](https://github.com/aayushraman07/Mangrove-Segmentation) | Computer-vision work on mangrove mapping. |
+
+## Areas I’m exploring
+
+`Computer vision` · `Remote sensing` · `Climate and agriculture data` · `Applied ML`
+
+I value reproducible data, clear evaluation, and honest notes about model limitations. Browse the repositories above or see [all my public work](https://github.com/aayushraman07?tab=repositories).
