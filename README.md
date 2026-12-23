@@ -15,7 +15,7 @@ I build practical projects around computer vision, geospatial monitoring, and de
 | Project | What it explores |
 | --- | --- |
 | [Fieldwise](https://github.com/aayushraman07/fieldwise-weather-planner) · [Live demo](https://aayushraman07.github.io/fieldwise-weather-planner/) | A small, key-free weather planning dashboard with rain, heat, and reference ET₀ signals. |
-| [Blue Sentinel](https://github.com/aayushraman07/blue-sentinel-mangrove-mrv) | A multi-sensor mangrove monitoring research prototype, with its archived experiment and limitations documented. |
+| [Blue Sentinel](https://github.com/aayushraman07/blue-sentinel-mangrove-mrv) | A 25-channel multi-temporal research system for mangrove mapping and change analysis, with an Earth Engine data builder and geospatial export workflow. |
 | [Plant Disease Classifier](https://github.com/aayushraman07/Plant-Disease-Classifier) | Transfer learning for plant-leaf disease classification with MobileNetV2 and PlantVillage. |
 | [Mangrove Segmentation](https://github.com/aayushraman07/Mangrove-Segmentation) | Computer-vision work on mangrove mapping. |
 
