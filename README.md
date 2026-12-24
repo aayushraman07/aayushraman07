@@ -21,6 +21,6 @@ I build practical projects around computer vision, geospatial monitoring, and de
 
 ## Areas I’m exploring
 
-`Computer vision` · `Remote sensing` · `Climate and agriculture data` · `Applied ML`
+`Computer vision` · `Remote sensing` · `Climate and agriculture data` · `Applied ML` . `Artificial Intelligence` . `Artificial General Intelligence`
 
 I focus on reproducible data, careful evaluation, and useful, well-documented research tools. Browse the repositories above or see [all my public work](https://github.com/aayushraman07?tab=repositories).
